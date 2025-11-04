@@ -1,0 +1,156 @@
+{
+	"song": {
+		"events": [
+			[
+				9600,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				14400,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				24000,
+				[
+					[
+						"Flash effect",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				100800,
+				[
+					[
+						"Dadbattle Spotlight",
+						"1",
+						""
+					],
+					[
+						"Dadbattle Spotlight",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				103200,
+				[
+					[
+						"Dadbattle Spotlight",
+						"3",
+						""
+					]
+				]
+			],
+			[
+				105600,
+				[
+					[
+						"Dadbattle Spotlight",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				108000,
+				[
+					[
+						"Dadbattle Spotlight",
+						"3",
+						""
+					]
+				]
+			],
+			[
+				110400,
+				[
+					[
+						"Dadbattle Spotlight",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				115200,
+				[
+					[
+						"Dadbattle Spotlight",
+						"3",
+						""
+					]
+				]
+			],
+			[
+				119700,
+				[
+					[
+						"Dadbattle Spotlight",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				121650,
+				[
+					[
+						"Play Animation",
+						"scream",
+						"Dad"
+					]
+				]
+			],
+			[
+				160800,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				163200,
+				[
+					[
+						"Hide or Show HUD elements",
+						"0",
+						""
+					]
+				]
+			]
+		]
+	}
+}

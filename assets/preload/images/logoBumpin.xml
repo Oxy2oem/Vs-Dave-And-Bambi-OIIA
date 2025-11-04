@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="logoBumping.png">
+<SubTexture name="logoBumping logoBumpin0000" x="0" y="0" width="468" height="374" frameX="-121" frameY="-25" frameWidth="743" frameHeight="423" />
+</TextureAtlas>

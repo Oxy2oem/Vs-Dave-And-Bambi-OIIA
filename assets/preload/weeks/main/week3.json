@@ -1,0 +1,48 @@
+{
+	"storyName": "Your New Week",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Unfairness",
+			"bambi3dUnfair",
+			[
+				239,
+				0,
+				0
+			]
+		],
+		[
+			"Thearchy",
+			"ThearExpunged",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"Phonophobia",
+			"phono",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"weekName": "Custom Week"
+}

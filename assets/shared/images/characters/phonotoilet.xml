@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="phonotoilet.png">
+<SubTexture name="phonotoilet sosudvoim0000" x="0" y="0" width="736" height="1083" frameX="0" frameY="0" frameWidth="736" frameHeight="1083" />
+</TextureAtlas>

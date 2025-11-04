@@ -1,0 +1,100 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				16,
+				-3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				8
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				3
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-14,
+				22
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "scared",
+			"indices": [],
+			"name": "scared"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				42,
+				11
+			],
+			"anim": "um",
+			"fps": 24,
+			"name": "um",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				0
+			],
+			"indices": [],
+			"fps": 32,
+			"anim": "idle",
+			"loop": true,
+			"name": "scared"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Dave_insanity_lol2",
+	"position": [
+		0,
+		160
+	],
+	"healthicon": "dave-annoyed",
+	"flip_x": false,
+	"healthbar_colors": [
+		15,
+		95,
+		255
+	],
+	"camera_position": [
+		-60,
+		8
+	],
+	"sing_duration": 6.1,
+	"scale": 1.1
+}

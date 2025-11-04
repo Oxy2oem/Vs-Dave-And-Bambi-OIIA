@@ -1,0 +1,50 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "",
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"House",
+			"dave",
+			[
+				15,
+				95,
+				255
+			]
+		],
+		[
+			"Memory",
+			"dave-annoyed",
+			[
+				15,
+				95,
+				255
+			]
+		],
+		[
+			"Interdimensional",
+			"dave3d",
+			[
+				208,
+				91,
+				81
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "Custom Week"
+}

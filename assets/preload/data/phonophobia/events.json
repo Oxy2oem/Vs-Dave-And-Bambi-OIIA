@@ -1,0 +1,196 @@
+{
+	"song": {
+		"events": [
+			[
+				132413.793103448,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				147126.436781609,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				148045.977011494,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				150804.597701149,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				151724.137931034,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				154482.758620689,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				155402.298850574,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				156321.839080459,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				157241.379310345,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				158160.91954023,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				159080.459770115,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				160000,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				191264.367816091,
+				[
+					[
+						"Hide or Show HUD elements",
+						"0",
+						""
+					]
+				]
+			]
+		]
+	}
+}

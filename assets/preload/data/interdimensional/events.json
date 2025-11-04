@@ -1,0 +1,146 @@
+{
+	"song": {
+		"events": [
+			[
+				3.28947368421053,
+				[
+					[
+						"Flash effect",
+						"2",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				10105.2631578947,
+				[
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					],
+					[
+						"Flash effect",
+						"2",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				18947.3684210526,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				20210.5263157895,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				40421.0526315789,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				80842.1052631578,
+				[
+					[
+						"Hide or Show HUD elements",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				120000,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				121263.157894737,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				227004.910805125,
+				[
+					[
+						"Hide or Show HUD elements",
+						"0",
+						""
+					],
+					[
+						"Change Character",
+						"1",
+						"dave-insanity"
+					],
+					[
+						"Play Animation",
+						"um",
+						"Dad"
+					]
+				]
+			]
+		]
+	}
+}

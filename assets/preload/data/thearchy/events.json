@@ -1,0 +1,136 @@
+{
+	"song": {
+		"events": [
+			[
+				18600,
+				[
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				38400,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				96000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				96600,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				97200,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				97800,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				98400,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				99000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				99600,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				100200,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				100800,
+				[
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				115200,
+				[
+					[
+						"Hide or Show HUD elements with Fade",
+						"0",
+						""
+					]
+				]
+			]
+		]
+	}
+}

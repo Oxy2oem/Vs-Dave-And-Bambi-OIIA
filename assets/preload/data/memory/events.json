@@ -1,0 +1,30 @@
+{
+	"song": {
+		"speed": 2.8,
+		"stage": "houseNight",
+		"player1": "bf",
+		"player2": "dave",
+		"player3": null,
+		"events": [
+			[
+				156000,
+				[
+					[
+						"Change Character",
+						"1",
+						"dave-insanity"
+					]
+				]
+			]
+		],
+		"notes": [],
+		"splashSkin": null,
+		"validScore": false,
+		"gfVersion": "gf",
+		"bpm": 160,
+		"arrowSkin": null,
+		"needsVoices": true,
+		"isSkinSep": null,
+		"song": "Memory"
+	}
+}

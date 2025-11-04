@@ -1,0 +1,41 @@
+{
+	"song": {
+		"events": [
+			[
+				25600,
+				[
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					],
+					[
+						"Flash effect",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				76800,
+				[
+					[
+						"Add Camera Zoom",
+						"0.45",
+						"0.040"
+					]
+				]
+			],
+			[
+				157600,
+				[
+					[
+						"Hide or Show HUD elements",
+						"0",
+						""
+					]
+				]
+			]
+		]
+	}
+}

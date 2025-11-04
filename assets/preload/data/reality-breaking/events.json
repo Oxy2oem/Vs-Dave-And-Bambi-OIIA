@@ -1,0 +1,251 @@
+{
+	"song": {
+		"events": [
+			[
+				16000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				17882.3529411765,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				19764.7058823529,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				21647.0588235294,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				23529.4117647059,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				25411.7647058823,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				27294.1176470588,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				29176.4705882353,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				29647.0588235294,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				29705.8823529412,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				29882.3529411765,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				30000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.015",
+						"0.015"
+					]
+				]
+			],
+			[
+				30117.6470588235,
+				[
+					[
+						"Flash effect",
+						"2",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				59764.705882353,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				60235.2941176471,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Flash effect",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					],
+					[
+						"Toggle Blocked Glitch",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				89882.3529411766,
+				[
+					[
+						"Hide or Show HUD elements",
+						"1",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				90352.9411764707,
+				[
+					[
+						"Thunderstorm type black screen",
+						"0",
+						""
+					],
+					[
+						"Flash effect",
+						"0",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				90352.9411764707,
+				[
+					[
+						"Toggle Blocked Glitch",
+						"0",
+						""
+					]
+				]
+			],
+			[
+				120470.588235294,
+				[
+					[
+						"Flash effect",
+						"2",
+						""
+					],
+					[
+						"Hide or Show HUD elements",
+						"0",
+						""
+					],
+					[
+						"Thunderstorm type black screen",
+						"1",
+						""
+					]
+				]
+			]
+		]
+	}
+}
