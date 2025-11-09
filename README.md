@@ -1,3 +1,4 @@
-# Friday Night Funkin' - Bambi's Purgatory
-hi gang this ~~was~~ is a dnb fanmod
+# Friday Night Funkin' - Vs Dave And Bambi OIIA
+VDABFANMOD
+yo
  
